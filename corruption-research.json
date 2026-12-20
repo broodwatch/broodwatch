@@ -1,7 +1,7 @@
 {
   "title": "BroodWatch Corruption and Foreign Trade Exposure",
   "asOf": "2026-12-20",
-  "scope": "Public-record research; not a live feed. Not all foreign commerce is corruption. No newly substantiated criminal scheme; allegations and exposures distinguished from adjudicated offenses.",
+  "scope": "Public-record research; not a live feed. Not all foreign commerce is corruption. No newly substantiated criminal scheme; allegations and exposures distinguished from adjudicated offenses. Foreign-source research prioritizes counterparty ledgers, foreign lender announcements, shipyard records and tender notices; U.S. disclosures used as corroboration only. No verified personal payment or previously unknown corruption.",
   "cases": [
     {
       "id": "ross-navigator",
@@ -507,6 +507,144 @@
       "title": "DOJ · Separate concealment sentence, February 16, 2024",
       "url": "https://www.justice.gov/usao-dc/pr/retired-fbi-special-agent-charge-sentenced-concealing-information-federal-bureau",
       "note": "Distinct $225,000 Albania-linked matter; not Russian trade proceeds."
+    },
+    {
+      "id": "F01",
+      "title": "CBRC approval, 25 March 2010 (Chinese legal archive copy)",
+      "url": "https://ydzk.chineselaw.com/lawdetail/637/534/91a9a3508105b1d7df2eaa1a0a72c86f.html",
+      "note": "Decision 银监函[2010]50号, clauses 1–3. Names the Chinese and American shareholders, contributions and permitted markets. Archive copy, not regulator-hosted original."
+    },
+    {
+      "id": "F02",
+      "title": "China Credit Trust · 2024 annual report (Chinese)",
+      "url": "https://www.cctic.com.cn/u/cms/www/202504/301728157kjr.pdf#page=48",
+      "note": "Printed p. 46, §6.1.2 consolidation table. RMB 50 million capital and 67% equity interest in 中诚宝捷思."
+    },
+    {
+      "id": "F03",
+      "title": "China Credit Trust · company history (Chinese)",
+      "url": "https://www.cctic.com.cn/portal/web/cctic/about_cctic_menu/overview",
+      "note": "First two paragraphs. State-held shares transferred to PICC Group in 2008; 32.9206% PICC share after 2010 capital increase and largest shareholder."
+    },
+    {
+      "id": "F04",
+      "title": "Guodu Securities · 2023 financial statement notes, Shanghai Stock Exchange (Chinese)",
+      "url": "https://static.sse.com.cn/disclosure/bond/announcement/company/c/new/2024-04-29/115475_20240429_VTNC.pdf#page=194",
+      "note": "Related-party services table, exact counterparty name. 2023 and 2022 expense figures in RMB, shares of category 13.69% and 22.69%."
+    },
+    {
+      "id": "F05",
+      "title": "Guodu Securities · 2025 financial statements, Shanghai Stock Exchange (Chinese)",
+      "url": "https://static.sse.com.cn/disclosure/bond/announcement/company/c/new/2026-04-16/244934_20260416_UU5U.pdf#page=93",
+      "note": "Printed pp. 91–92 of 105-page financial statement notes, related-party services table. FY2025/FY2024 expense figures."
+    },
+    {
+      "id": "F06",
+      "title": "Guodu Securities · first-half 2025 financial statements, Shanghai Stock Exchange (Chinese)",
+      "url": "https://static.sse.com.cn/disclosure/bond/announcement/company/c/new/2025-08-19/185544_20250819_AUGW.pdf#page=133",
+      "note": "Printed p. 133, Jan–June 2025 and comparator. Interim expenses are included in annual totals; do not add them again."
+    },
+    {
+      "id": "F07",
+      "title": "Guodu Securities · June 2026 bond prospectus, Shanghai Stock Exchange (Chinese)",
+      "url": "https://static.sse.com.cn/disclosure/bond/announcement/company/c/new/2026-06-04/245279_20260604_HGAB.pdf#page=99",
+      "note": "Printed p. 99, related-party payables. Units of RMB 10,000; year-end 2025 payable 30.54 and 2024 61.19 (rounded)."
+    },
+    {
+      "id": "F08",
+      "title": "Air China · group finance company procurement notice, 7 August 2026 (Chinese)",
+      "url": "https://webresource.airchina.com.cn/zh-CN/content/c/2026-08-07/30153.shtml",
+      "note": "Proposed single-source supplier for secondary-market bond brokerage; internal funds, no award or amount established."
+    },
+    {
+      "id": "F09",
+      "title": "Guoxin Guozheng Fund Management · procurement notice, 1 July 2026 (Chinese)",
+      "url": "https://www.crsfund.com.cn/about/show/id/38.shtml",
+      "note": "Sections 3 and 5: six proposed providers including China Credit BGC; fee schedule, actual amount dependent on transaction volumes."
+    },
+    {
+      "id": "F10",
+      "title": "Chang'an Bank · tender agent bid-ranking notice, 6 November 2026 (Chinese)",
+      "url": "https://www.365trade.com.cn/jfwzb/894019.jhtml",
+      "note": "Tender CAYH-2026057/SCZA2026-ZB-2908/001. BGC affiliate ranked first; four shortlisted candidates each quoted 60% discount rate for three years. Not a verified final contract."
+    },
+    {
+      "id": "F11",
+      "title": "China Interbank Dealers Association · disciplinary register (Chinese)",
+      "url": "https://www.nafmii.org.cn/zlgl/zlcf/zlcfgl/index_36.html",
+      "note": "Entries 367–368, 8 October 2019: company reprimand and corrective order; separately an employee reprimand. Historic corporate compliance event, not an accusation against a U.S. official."
+    },
+    {
+      "id": "F12",
+      "title": "BGC Group · equity-method table, third quarter 2026 (U.S. corroboration only)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1094831/000162828026072118/R43.htm",
+      "note": "33% voting interest as of 30 Sept 2026 and 31 Dec 2025; carrying values $22.730M and $23.031M. Not dividend or personal asset value."
+    },
+    {
+      "id": "F13",
+      "title": "Taiwan First Bank · Foremost loan, 21 March 2019 (traditional Chinese)",
+      "url": "https://www.firstbank.com.tw/sites/fcb/touch/zh_TW/1565687840454",
+      "note": "Signed 20 March in New York; seven-year US$67M project financing for Sheng May and Hong May; fifth collaboration since 2012; names Elaine Chao's office and family relation."
+    },
+    {
+      "id": "F14",
+      "title": "Taiwan First Bank · Foremost loan, 15 April 2025 (traditional Chinese)",
+      "url": "https://www.firstbank.com.tw/sites/fcb/zh_TW/1565707245381",
+      "note": "US$99.4M syndication involving five banks, two planned 181,700-ton vessels 仁梅 and 愛梅. Delivery anticipated September 2027, tenth cooperation since 2012."
+    },
+    {
+      "id": "F15",
+      "title": "Shanghai Waigaoqiao Shipbuilding · company magazine, 2021 issue 3 (Chinese)",
+      "url": "https://en.chinasws.com/uploads/file/20230114/yh35.pdf#page=10",
+      "note": "Printed p. 18. 21 July naming ceremony, completed ten-vessel series; total 24 large bulk carriers delivered and operated since first cooperation in 2002. Company publication."
+    },
+    {
+      "id": "F16",
+      "title": "China Shipbuilding Trading Co. · delivery notice, 21 July 2021 (English)",
+      "url": "https://www.chinaships.com/news_list/1773636745607200768-72-12.html",
+      "note": "Teng May 210,000 DWT, last of ten, CSSC's trading and shipbuilding businesses; corroborates project completion."
+    },
+    {
+      "id": "F17",
+      "title": "MarineVesselTraffic · Sheng May (ship data)",
+      "url": "https://www.marinevesseltraffic.com/ship-owner-manager-ism-data/SHENG-MAY/9847061/636018486",
+      "note": "IMO 9847061, 2019-built vessel; commercial vessel record, not a builder certificate."
+    },
+    {
+      "id": "F18",
+      "title": "MarineVesselTraffic · Hong May (ship data)",
+      "url": "https://www.marinevesseltraffic.com/ship-owner-manager-ism-data/HONG-MAY/9847073/636018487",
+      "note": "IMO 9847073, 2019-built vessel; commercial vessel record, not a builder certificate."
+    },
+    {
+      "id": "F19",
+      "title": "Sibur Holding · 2015 IFRS notes (Russian academy report archive)",
+      "url": "https://reportcollection.inion.ru/reports/download/?reportId=1292#page=26",
+      "note": "Notes to consolidated statements, sale of Sibur-Portenergo to Baltic Sea Transhipment PTE Ltd; buyer consortium includes RDIF. Initial cash, deferred and conditional consideration."
+    },
+    {
+      "id": "F20",
+      "title": "Sibur Holding · 2017 IFRS notes (Russian academy report archive)",
+      "url": "https://reportcollection.inion.ru/reports/download/?reportId=1298#page=34",
+      "note": "Sale consideration: 21,335 million RUB received 2015; 3,445 million RUB received July 2016; separate contingent USD18M formula. See also earlier note on take-or-pay."
+    },
+    {
+      "id": "F21",
+      "title": "Sibur Holding · 2019 IFRS notes (Russian academy report archive)",
+      "url": "https://reportcollection.inion.ru/reports/download/?reportId=1307#page=19",
+      "note": "Printed p. 8, Portenergo divestiture, full LPG capacity obligation on take-or-pay terms to Dec 2029 as reported then; Sibur operating remuneration and buyer termination rights."
+    },
+    {
+      "id": "F22",
+      "title": "PortNews · Russian maritime trade report quoting Sibur, 8 February 2017 (Russian)",
+      "url": "https://portnews.ru/news/233929/",
+      "note": "Identifies Navigator Luga and Navigator Yauza at Ust-Luga. Trade reporting, not a charter invoice or primary financial document."
+    },
+    {
+      "id": "F23",
+      "title": "Reuters · Lutnick China business ties, 21 November 2024 (press baseline)",
+      "url": "https://www.reuters.com/world/us/lutnicks-china-ties-draw-fire-after-trump-taps-him-lead-us-trade-tariffs-2024-11-21/",
+      "note": "Broader BGC–China Credit Trust relationship was already covered; not presented as a new discovery."
     }
   ],
   "portals": [
@@ -550,5 +688,364 @@
       "url": "https://dataweb.usitc.gov/",
       "description": "Official aggregated merchandise trade; not shipment-level proof of a person's earnings."
     }
-  ]
+  ],
+  "foreignResearch": {
+    "asOf": "2026-12-20",
+    "sourcePolicy": "Foreign-origin primary financial, bank, corporate, tender and regulatory documents lead; U.S. records and known press are used only for identity, office/ownership timelines and counterevidence. Public records are often obscure, but not secret. No claim of exclusivity or guilt.",
+    "searches": [
+      {
+        "stream": "Chinese ledger / domestic procurement",
+        "queries": [
+          "\"中诚宝捷思货币经纪有限公司\" \"投资咨询服务支出\" 2022 2023 site:static.sse.com.cn",
+          "\"中诚宝捷思货币经纪有限公司\" \"投资咨询服务支出\" 2025 2024",
+          "\"中诚宝捷思\" \"33%\" 股东 宝捷思",
+          "\"中诚宝捷思\" 采购 中标 费率 金额",
+          "\"中诚宝捷思\" \"中国航空集团财务\" 2026 成交",
+          "\"CAYH-2026057\" 中标结果 中诚宝捷思"
+        ],
+        "result": "Exact alias, annual/interim expense records, accounts payable and proposed procurement. Search did not verify original final Air China or Chang'an award."
+      },
+      {
+        "stream": "Foreign bank and vessel linkage",
+        "queries": [
+          "\"福茂\" 9940萬 一銀 聯貸 site:firstbank.com.tw",
+          "\"SHENG MAY\" \"HONG MAY\" shipbuilder China Foremost 2019",
+          "\"SHENG MAY\" ship IMO built shipyard",
+          "\"HONG MAY\" ship IMO built shipyard",
+          "\"福茂\" \"腾梅\" 外高桥 2021 福茂 船舶 中船"
+        ],
+        "result": "Two first-party lender notices, Chinese manufacturer/trader confirmation and ship identities. Registry records did not identify the financed ships' builders; direct class-register lookup failed. No cross-link invented."
+      },
+      {
+        "stream": "Russian export-terminal accounts",
+        "queries": [
+          "\"СИБУР-Портэнерго\" \"2016\" \"продажи\" \"млн\" СИБУР финансовая отчетность",
+          "\"Baltic Sea Transhipment\" \"SIBUR\" sale 2016 annual report Russia",
+          "\"Навигатор Луга\" газовоз Сибур",
+          "\"Навигатор Яуза\" газовоз Сибур"
+        ],
+        "result": "Russian IFRS notes and industry reporting; terminal financial records verified, no individual charter invoice or personal proceeds located."
+      },
+      {
+        "stream": "English-language prior-reporting check",
+        "queries": [
+          "\"Guodu Securities\" \"China Credit BGC\" \"Lutnick\"",
+          "\"China Credit BGC\" \"Guodu Securities\" fees 2025",
+          "\"Air China\" \"China Credit BGC\" Lutnick",
+          "\"Foremost Group\" \"$67 million\" \"Sheng May\" Hong May",
+          "\"Foremost Group\" \"$99.4 million\" \"Ren May\" \"Ai May\"",
+          "\"Sibur\" \"Portenergo\" \"Ross\" \"21,335\" \"3,445\""
+        ],
+        "result": "Targeted searches did not locate U.S. press articles reporting these specific ledger amounts, lender pair/total or Russian divestiture calculation. The broad Lutnick, Chao and Ross business ties have already been reported; Reuters and ICIJ baseline retained. Search coverage is incomplete, including blocked outlets, indexing gaps and paywalls; absence of coverage is not established."
+      }
+    ],
+    "exclusions": [
+      "Unverified legal-entity alias matching; financial reports with aggregate group-level profits not attributable to the named business; no assumptions about a person's proportional share of turnover.",
+      "Chinese wealth-management records listing securities investments were excluded from fee totals: investment principal is not brokerage revenue. Bid notices were not treated as completed contracts.",
+      "No paid bills-of-lading services, private customs declarations, bank records, corporate dividend registers or confidential records were accessed. The work does not establish undisclosed personal enrichment, corruption, sanctions violations, an official quid pro quo, or exclusive first publication."
+    ],
+    "next": [
+      "Obtain and reconcile counterparty invoices, service contracts, dates of settlement, and dividend declarations for the exact China Credit BGC entity; seek comment and independently test particular official matters.",
+      "Obtain vessel-builder contracts, IMO-level mortgage/registry history and lender draw schedules; reconcile vessel projects to confirmed China-built hulls and official timeline.",
+      "Seek historical customs/manifest and charter settlement records, ideally by IMO and date, for the Russian trade corridor; trace beneficial ownership and payments; test negative explanations."
+    ],
+    "dossiers": [
+      {
+        "id": "foreign-bgc",
+        "caseId": "lutnick-bgc",
+        "title": "China Credit BGC: follow the counterparty’s ledger",
+        "tags": [
+          "China",
+          "Financial services",
+          "2022–2026"
+        ],
+        "status": "Documented corporate expenses; personal receipt unverified",
+        "metric": "RMB 12.20M",
+        "metricLabel": "Four fiscal years of Guodu investment-consulting expenses attributed to the named brokerage",
+        "summary": "The previously reported BGC–China Credit Trust joint venture is not the new finding. BroodWatch matched the exact Chinese legal name against the expense tables of a Chinese securities company, its interim financial statements, its payable balances and recent Chinese procurement records. The earlier U.S. divestiture timeline remains material context.",
+        "facts": [
+          [
+            "Establish the exact counterparty",
+            "The original Chinese banking regulator authorization (archived copy) identified BGC Partners and China Credit Trust as 33% and 67% shareholders, respectively. China Credit Trust's 2024 report confirms its 67% holding; its company history identifies PICC Group as largest shareholder after a state-owned equity transfer. BGC's September 2026 U.S. equity-method table independently confirms its corporate 33% voting interest. The 2010 capital contributions were RMB 16.5M and RMB 33.5M.",
+            [
+              "F01",
+              "F02",
+              "F03",
+              "F12"
+            ]
+          ],
+          [
+            "FY2022–2025 counterparty documentation",
+            "Guodu Securities (国都证券股份有限公司) recorded investment consulting service expenditure to 中诚宝捷思货币经纪有限公司 (China Credit BGC Money Broking Company Limited). FY2022 and FY2023 amounts appear side by side in the 2023 financial notes; FY2024 and FY2025 appear in the 2025 financial notes.",
+            [
+              "F04",
+              "F05"
+            ]
+          ],
+          [
+            "2025 interim and unpaid balance",
+            "The first-half 2025 report records RMB 987,858.01 versus RMB 971,451.81 in first-half 2024 (+1.69%). The 2026 bond prospectus records RMB 305,400 payable at 2025 year-end versus RMB 611,900 at 2024 year-end, rounded from the table's units of RMB 10,000. These are accounting liabilities, not additional annual expense or receipt records.",
+            [
+              "F06",
+              "F07"
+            ]
+          ],
+          [
+            "2026 commercial activity",
+            "Air China Group Finance proposed the affiliate as its single-source secondary-market bond broker on 7 August; the purchaser's source of funds was internal, not an identified government grant. Guoxin Guozheng Fund Management listed the affiliate among six proposed providers on 1 July, with a transaction-based fee schedule; for certain other bonds over five years, 0.555 basis points of settlement value. Chang'an Bank's 6 November tender ranked the affiliate first among four shortlisted candidates at a quoted 60% discount rate for three years. No final award, trade notional or actual fee was verified in these notices.",
+            [
+              "F08",
+              "F09",
+              "F10"
+            ]
+          ],
+          [
+            "Historic compliance evidence",
+            "China's interbank market dealers association recorded a corporate reprimand and corrective order in October 2019, plus an employee reprimand. This predates Lutnick's government service and is not evidence of his personal misconduct.",
+            [
+              "F11"
+            ]
+          ]
+        ],
+        "table": {
+          "caption": "Guodu Securities related-party accounting: investment consulting service expenses (RMB)",
+          "headers": [
+            "Fiscal period",
+            "RMB expense",
+            "Source"
+          ],
+          "rows": [
+            [
+              "2022",
+              "3,833,910.89",
+              "F04"
+            ],
+            [
+              "2023",
+              "3,390,120.56",
+              "F04"
+            ],
+            [
+              "2024",
+              "2,990,365.30",
+              "F05"
+            ],
+            [
+              "2025",
+              "1,990,254.56",
+              "F05"
+            ],
+            [
+              "Total (2022–2025)",
+              "12,204,651.31",
+              "F04, F05"
+            ]
+          ]
+        },
+        "analysis": "The four non-overlapping annual expense amounts sum to RMB 12,204,651.31. Full-year expenses fell 48.09% from 2022 to 2025 and 33.44% from 2024 to 2025, despite first-half 2025 being 1.69% above its prior-year comparator. First-half 2025 spans the Secretary's February appointment and the May sale agreement; it predates the October completion of remaining divestitures disclosed in the U.S. record. It includes pre-appointment days. The exact booking, payment and distribution dates are unavailable.",
+        "gap": "No verified personal China-origin dividend, payment or official favor. A 33% corporate interest does not entitle anyone to 33% of gross expenses. No customer-specific profit, invoice, bank transfer, dividend resolution or personal beneficial entitlement has been established. Annual expense cannot be allocated to days in office. BGC reported a $22.73M carrying value of the corporate investment in September 2026; not personal wealth. Review contract award, payment ledger, dividend register and officially documented decisions before escalating.",
+        "refs": [
+          "F01",
+          "F02",
+          "F03",
+          "F04",
+          "F05",
+          "F06",
+          "F07",
+          "F08",
+          "F09",
+          "F10",
+          "F11",
+          "F12",
+          "F23",
+          "L1",
+          "L2",
+          "L3",
+          "L4"
+        ]
+      },
+      {
+        "id": "foreign-foremost",
+        "caseId": "chao-foremost",
+        "title": "Foremost Group: reconstruct the vessel financing and China orders",
+        "tags": [
+          "China",
+          "Taiwan financing",
+          "Maritime"
+        ],
+        "status": "Documented family-company activity; no personal proceeds established",
+        "metric": "US$166.4M",
+        "metricLabel": "Two signed Taiwanese syndicated loan facilities in 2019 and 2025, not earnings or PRC funds",
+        "summary": "The Chao family's shipping company and its longstanding China relationships were previously reported. Taiwanese lender announcements and the Chinese shipbuilder's own publication now permit a more granular account of separately documented financing and shipbuilding. Taiwan's financial institutions are distinct from PRC institutions.",
+        "facts": [
+          [
+            "20 March 2019 — signed while Elaine Chao served as Transportation Secretary",
+            "First Bank's New York branch arranged a seven-year US$67M syndicated loan, joined by Land Bank of Taiwan and Taiwan Cooperative Bank, for two new bulk vessels, Sheng May and Hong May. The bank says this was its fifth collaboration with Foremost since 2012. The source explicitly identifies the family connection and Elaine Chao's then-current office. Commercial vessel records match both named ships (IMO 9847061 and 9847073, built 2019). Neither record establishes a builder or draws against the loan.",
+            [
+              "F13",
+              "F17",
+              "F18"
+            ]
+          ],
+          [
+            "21 July 2021 — Chinese yard completed ten-ship series",
+            "Shanghai Waigaoqiao Shipbuilding's Chinese-language magazine states that the 210,000-DWT Teng May marked the completion of ten vessels; the yard reported 24 large bulk-carrier deliveries to Foremost since their first cooperation in 2002. China Shipbuilding Trading Co. independently documents Teng May's delivery as the tenth vessel. This date follows Elaine Chao's departure from office. Ten are a subset of the cumulative 24, not additive.",
+            [
+              "F15",
+              "F16"
+            ]
+          ],
+          [
+            "15 April 2025 — tenth known syndication by this lender",
+            "First Bank announced a US$99.4M signed facility with four additional Taiwanese banks for planned 181,700-ton vessels 仁梅 and 愛梅; projected September 2027 delivery. The bank describes it as the tenth syndication with Foremost since 2012. No specific shipyard, disbursement or completion was verified.",
+            [
+              "F14"
+            ]
+          ]
+        ],
+        "table": {
+          "caption": "Separate, lender-reported ship-finance commitments",
+          "headers": [
+            "Signed",
+            "Amount (USD)",
+            "Source"
+          ],
+          "rows": [
+            [
+              "2019-03-20",
+              "67,000,000",
+              "F13"
+            ],
+            [
+              "2025-04-15",
+              "99,400,000",
+              "F14"
+            ],
+            [
+              "Total",
+              "166,400,000",
+              "F13, F14"
+            ]
+          ]
+        },
+        "analysis": "The sum of the two specifically identified facilities is US$166.4M; no calculation of the other eight syndications is made. The 2019 financing overlaps public service; 2021 Chinese delivery and 2025 Taiwan financing do not. The Chinese shipyard's cumulative delivery count establishes a recurring supplier relationship, independent of the bank facilities.",
+        "gap": "These loan commitments are debt financing, not profits or cash receipts. The four loan-financed ships are not established as part of the Chinese yard's ten-vessel series; do not match them merely by size or naming convention. The individual PRC build contracts, ship mortgage files, vessel acquisition prices, draw schedules, family distributions and Elaine Chao's personal ownership or benefit are unverified. Her OIG review and prosecutorial declinations remain material context.",
+        "refs": [
+          "F13",
+          "F14",
+          "F15",
+          "F16",
+          "F17",
+          "F18",
+          "C1"
+        ]
+      },
+      {
+        "id": "foreign-sibur",
+        "caseId": "ross-navigator",
+        "title": "Sibur: reconstruct the Russian export-terminal contract",
+        "tags": [
+          "Russia",
+          "LPG infrastructure",
+          "2015–2019"
+        ],
+        "status": "Verified infrastructure accounting; financial link to Ross unestablished",
+        "metric": "RUB 24.78B",
+        "metricLabel": "Cash consideration received by Sibur for terminal divestiture, 2015–2016; not Navigator or Ross income",
+        "summary": "The Ross/Navigator/Sibur commercial relationship was disclosed in the Paradise Papers and is not a novel discovery. Russian-language IFRS notes preserved in a research archive reveal additional financial and contractual detail about the Russian terminal from which those vessels operated.",
+        "facts": [
+          [
+            "November 2015 — terminal ownership changed",
+            "Sibur's 2015 financial notes identify the sale of 100% of Sibur-Portenergo, operator of the Ust-Luga LPG and naphtha terminal, to Baltic Sea Transhipment PTE Ltd, a consortium that included the Russian Direct Investment Fund. The company recorded RUB 21.335B cash at sale and separate deferred and contingent consideration.",
+            [
+              "F19"
+            ]
+          ],
+          [
+            "July 2016 — deferred amount recorded received",
+            "The 2017 financial notes report RUB 3.445B received upon confirmation of terminal capacity. They separately describe an USD18M contingent sum tied to future transshipment contract pricing. Its reported year-end 2017 carrying value was RUB 736M; a conditional valuation is not a second cash receipt.",
+            [
+              "F20"
+            ]
+          ],
+          [
+            "2017 — ship-to-terminal join",
+            "Russian maritime trade reporting, citing Sibur's press service, identifies the Navigator Luga and Navigator Yauza, long-term chartered for refrigerated LPG service via Ust-Luga. The underlying charter relationship is historically documented, not an exclusive finding; the article is corroborating trade reporting, not a primary payment record.",
+            [
+              "F22",
+              "R6"
+            ]
+          ],
+          [
+            "Contract economics — Russian company accounting",
+            "Sibur's 2019 notes describe a take-or-pay transshipment agreement until December 2029 as reported then, requiring use of the terminal's full LPG handling capacity. After the sale, a Sibur subsidiary operated the facility for remuneration, but the buyer could terminate the operating agreement. These are distinct arrangements from ship charter contracts.",
+            [
+              "F21"
+            ]
+          ]
+        ],
+        "table": {
+          "caption": "Russian-side terminal divestiture cash consideration",
+          "headers": [
+            "Receipt period",
+            "Amount (RUB)",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Nov 2015",
+              "21,335,000,000",
+              "F19, F20"
+            ],
+            [
+              "Jul 2016",
+              "3,445,000,000",
+              "F20"
+            ],
+            [
+              "Total documented cash",
+              "24,780,000,000",
+              "F19, F20"
+            ]
+          ]
+        },
+        "analysis": "RUB 21.335B + RUB 3.445B = RUB 24.78B documented cash consideration, excluding the conditional amount and any later payments. The separate contractual capacity commitment supplies context for the export corridor's economics. It does not allocate terminal money, charter income or capital gains to Navigator or Ross. The terminal sale receipts predate his Commerce tenure.",
+        "gap": "No authenticated vessel-level manifests, cargo invoices, charter settlement ledger or personal dividend trail was obtained. The buyer's economic role is separate from the charterer and shipowner. No evidence connects Ross to the buyer, terminal proceeds or contingent consideration. This is a corroborated infrastructure relationship, not a newly substantiated Russian corruption lead.",
+        "refs": [
+          "F19",
+          "F20",
+          "F21",
+          "F22",
+          "R1",
+          "R2",
+          "R6"
+        ]
+      }
+    ],
+    "sourceIds": [
+      "F01",
+      "F02",
+      "F03",
+      "F04",
+      "F05",
+      "F06",
+      "F07",
+      "F08",
+      "F09",
+      "F10",
+      "F11",
+      "F12",
+      "F13",
+      "F14",
+      "F15",
+      "F16",
+      "F17",
+      "F18",
+      "F19",
+      "F20",
+      "F21",
+      "F22",
+      "F23"
+    ]
+  }
 }
