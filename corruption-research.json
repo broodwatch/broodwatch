@@ -1,0 +1,554 @@
+{
+  "title": "BroodWatch Corruption and Foreign Trade Exposure",
+  "asOf": "2026-12-20",
+  "scope": "Public-record research; not a live feed. Not all foreign commerce is corruption. No newly substantiated criminal scheme; allegations and exposures distinguished from adjudicated offenses.",
+  "cases": [
+    {
+      "id": "ross-navigator",
+      "name": "Wilbur Ross / Navigator Holdings",
+      "country": "Russia",
+      "status": "exposure",
+      "statusText": "Documented commercial exposure · no finding of corruption",
+      "role": "Former U.S. Secretary of Commerce • 2017–2021",
+      "sector": "Maritime trade / petrochemicals",
+      "metric": "≈ $35.5M",
+      "metricLabel": "Estimated 2017 Navigator revenue from Sibur — not Ross income",
+      "summary": "A Russian petrochemical customer became materially more important to the shipping company during the first calendar year of Ross's Commerce tenure. Public corporate and ethics records justify examining the ownership and decision timelines, but do not establish an illegal transaction or personal profit.",
+      "facts": [
+        [
+          "2015 ownership filing",
+          "Fund IV and Fund V reported 13,058,516 and 4,422,528 shares respectively. Ross was linked through general-partner governance; the figures are fund holdings, not personally owned shares.",
+          [
+            "R3"
+          ]
+        ],
+        [
+          "2017 disclosure and independent reporting",
+          "The ethics agreement addressed recusal and divestiture; ICIJ reported indirect retained investment exposure and the Commerce Department's stated recusal from transoceanic shipping matters.",
+          [
+            "R4",
+            "R6"
+          ]
+        ],
+        [
+          "2016–2017 customer data",
+          "Sibur was 7.9% of operating revenue in 2016 and 11.9% in 2017. Total operating revenue was $294.112M and $298.595M respectively.",
+          [
+            "R1",
+            "R2"
+          ]
+        ],
+        [
+          "2018 ethics correspondence",
+          "OGE acknowledged requests for an SEC inquiry into Navigator-related trading; it explained that certifying a disclosure is not approving the transactions. The letter is not a securities-law adjudication.",
+          [
+            "R5"
+          ]
+        ]
+      ],
+      "analysis": "Derived: $294.112M × 7.9% ≈ $23.23M; $298.595M × 11.9% ≈ $35.53M. Estimated customer revenue rose $12.30M (52.9%), versus 1.5% growth in total company revenue. Concentration rose 4.0 percentage points. Percentages were rounded by the issuer. The 2017 annual total is not confined to months of public service.",
+      "gap": "Obtain date-specific personal ownership, fund distributions, relevant recusals and any particular policy matter. Test alternative explanations including fleet expansion and ordinary charter economics. Screen sanctions at the transaction date, not today's list. No personal receipt or improper official act is established.",
+      "links": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R5",
+        "R6"
+      ],
+      "series": [
+        [
+          "2016",
+          7.9
+        ],
+        [
+          "2017",
+          11.9
+        ]
+      ],
+      "seriesCaption": "Sibur share of Navigator’s annual revenue"
+    },
+    {
+      "id": "sun-hu",
+      "name": "Linda Sun / Chris Hu",
+      "country": "China",
+      "status": "alleged",
+      "statusText": "Charged · mistrial · allegations disputed",
+      "role": "Former New York governor's aide",
+      "sector": "Seafood exports / PPE procurement",
+      "metric": "$8.03M",
+      "metricLabel": "Expected PPE-contract profits alleged by prosecutors, not adjudicated",
+      "summary": "Federal prosecutors alleged that the former state official received commercial benefits linked to her husband's China-facing seafood business and facilitated procurement contracts with connected companies. The jury deadlocked on every count in December 2025; neither defendant was convicted in that trial.",
+      "facts": [
+        [
+          "2016–2017 export allegations",
+          "The original indictment describes discussions of live-seafood exports into Henan and a 2017 investment and trade event. These are prosecution allegations, not established facts.",
+          [
+            "S1"
+          ]
+        ],
+        [
+          "2020–2021 PPE allegations",
+          "Prosecutors say spreadsheet entries recorded approximately $2.3M in payments from one supplier and $8,029,741 in expected profit from contracts involving two companies. The latter is projected profit and is not an established payout. Do not sum the figures.",
+          [
+            "S2",
+            "S6"
+          ]
+        ],
+        [
+          "December 22, 2025 trial outcome",
+          "A mistrial followed a deadlocked jury. Both defendants maintained innocence; their defense contested the government's interpretation.",
+          [
+            "S3",
+            "S4"
+          ]
+        ],
+        [
+          "December 16, 2026 status",
+          "Local reporting describes proposed April or June 2027 retrial dates. No final retrial date or subsequent verdict was verified in the court record reviewed.",
+          [
+            "S5"
+          ]
+        ]
+      ],
+      "analysis": "The export and procurement allegations describe two distinct commercial channels. Their amounts, counterparties and periods must be kept separate; an alleged profit forecast is not evidence of funds actually received. The China-facing export hypothesis can be tested against corporate export records independently of the PPE allegations.",
+      "gap": "Obtain the latest docket and complete charging instruments, award identifiers, supplier ownership and actual disbursements, export documents and trial exhibits. Retain exculpatory records and defense explanations. Presumption of innocence applies.",
+      "links": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ]
+    },
+    {
+      "id": "lutnick-bgc",
+      "name": "Howard Lutnick / BGC Group",
+      "country": "China",
+      "status": "mitigated",
+      "statusText": "Disclosed business exposure · documented divestiture",
+      "role": "U.S. Secretary of Commerce appointment, 2025",
+      "sector": "Financial and commodity-market brokerage",
+      "metric": "143 days",
+      "metricLabel": "May 16 sale agreement to October 6 closing of remaining transactions",
+      "summary": "Joining the ethics agreement, transaction report and issuer filings provides a dated ownership-transition audit trail for a global brokerage with China-facing operations. This is a governance and recusal-review lead, not an accusation of corruption.",
+      "facts": [
+        [
+          "January 21, 2025",
+          "OGE ethics agreement includes recusal and divestiture provisions. Its subsidiary appendix names BGC China Holdings, BGC China and Hong Kong entities.",
+          [
+            "L1"
+          ]
+        ],
+        [
+          "February–May 2025",
+          "BGC reports Howard Lutnick stepped down on February 18; on May 16 he agreed to sell 16,452,850 Class A shares, with most closing May 19.",
+          [
+            "L4"
+          ]
+        ],
+        [
+          "October 6, 2025",
+          "OGE's signed November 5 transaction report records sales of several interests, noting May 16 agreements and closing after regulatory approvals. The SEC filing describes completion, including transfer to trusts controlled by his son. This is reported divestiture, not an unexplained payment.",
+          [
+            "L2",
+            "L4"
+          ]
+        ],
+        [
+          "April 10, 2026",
+          "SEC filing states Howard Lutnick no longer held voting or dispositive power over BGC securities after closing; Brandon Lutnick held 74.9% of voting power as of April 10. BGC's FY2025 filings list Beijing, Shanghai and Hong Kong offices.",
+          [
+            "L3",
+            "L4"
+          ]
+        ]
+      ],
+      "analysis": "Calendar subtraction: October 6 minus May 16 = 143 days; October 6 minus February 18 = 230 days. These are transition durations, not compliance deadlines. The firm's international business nexus and family voting control after closing are documented governance facts. They do not show Chinese-origin income to the Secretary, unlawful retention or favorable treatment.",
+      "gap": "Review agency recusal scope and dates, any documented ethics authorizations and particular matters affecting the named entities; reconcile ownership and benefits only within applicable disclosure restrictions. No such improper matter or personal China-derived profit was identified.",
+      "links": [
+        "L1",
+        "L2",
+        "L3",
+        "L4"
+      ]
+    },
+    {
+      "id": "trump-icbc",
+      "name": "Donald Trump / ICBC lease",
+      "country": "China",
+      "status": "exposure",
+      "statusText": "Documented lease · disputed staff assessment",
+      "role": "U.S. President • first term examined (2017–2021)",
+      "sector": "Commercial leasing / hospitality",
+      "metric": "96.1%",
+      "metricLabel": "Share of staff-reported China-linked total attributable to estimated ICBC rent",
+      "summary": "The SEC offering material independently supports the annual underwritten rent assumption used by House Oversight Democratic staff. The staff total is composed primarily of estimated lease payments, not a complete bank-verified record of money transferred to an individual.",
+      "facts": [
+        [
+          "2012 SEC filing",
+          "ICBC is listed as a major tenant with $1,948,180 annual underwritten base rent and a lease expiration of October 31, 2019.",
+          [
+            "T1"
+          ]
+        ],
+        [
+          "January 2024 staff report",
+          "Democratic committee staff estimated ICBC-related rent of $5,357,495 from February 2017 through October 2019; it also reported $195,662 in Hainan Airlines hotel charges across a period beginning November 2016 and a $19,391 Chinese embassy deposit.",
+          [
+            "T2",
+            "T3"
+          ]
+        ],
+        [
+          "Response and litigation",
+          "Republican committee chairman James Comer rejected the staff assessment as involving legitimate business; Reuters reported that Trump's campaign did not immediately comment. The Supreme Court directed dismissal of the CREW emoluments case as moot in January 2021; this did not resolve its merits.",
+          [
+            "T4",
+            "T5"
+          ]
+        ]
+      ],
+      "analysis": "$1,948,180 × 33/12 = $5,357,495. Adding $195,662 and $19,391 reproduces $5,572,548. Estimated rent accounts for 96.14%; the other two components total $215,053. The annual rent is an underwriting figure, not a payment receipt. Hainan's reported period includes pre-inauguration dates, and a deposit is not necessarily a final charge.",
+      "gap": "Obtain actual rent ledgers, lease amendments, dates of individual hotel charges, deposit settlement, beneficial ownership and net distributions. Review any relevant official action separately. No quid pro quo, personal net profit or adjudicated emoluments violation is established by this calculation.",
+      "links": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5"
+      ]
+    },
+    {
+      "id": "huizar-shenzhen",
+      "name": "José Huizar / Shen Zhen New World",
+      "country": "China",
+      "status": "adjudicated",
+      "statusText": "Adjudicated bribery-related criminal case",
+      "role": "Former Los Angeles City Councilmember",
+      "sector": "Cross-border real-estate investment (not merchandise trade)",
+      "metric": ">$1M",
+      "metricLabel": "Benefits in Chinese-linked developer scheme",
+      "summary": "A Chinese-linked property developer's U.S. company was convicted in 2022 for paying bribes to obtain government action on a hotel redevelopment. Huizar pleaded guilty to racketeering conspiracy and tax evasion and received a 13-year sentence in 2024.",
+      "facts": [
+        [
+          "2022 company verdict",
+          "Shen Zhen New World I LLC was found guilty of offenses arising from benefits paid to the councilmember for approvals of a development project.",
+          [
+            "H1"
+          ]
+        ],
+        [
+          "2023 company sentence",
+          "The court imposed probation and a $4M fine on the company. A $600,000 sham loan was included within the bribe benefits.",
+          [
+            "H3"
+          ]
+        ],
+        [
+          "2024 Huizar sentence",
+          "DOJ reported more than $1M in benefits from the developer and additional distinct schemes in the broader case. Huizar's 156-month sentence followed a guilty plea.",
+          [
+            "H2"
+          ]
+        ]
+      ],
+      "analysis": "An enforcement benchmark for matching public land-use authority, a corporate counterparty and benefits. The $600,000 collateral/sham-loan item is within the Chinese-linked benefit amount; the company's $4M fine and other developers' payments are different measures and must not be added.",
+      "gap": "This is established historical misconduct, not a new allegation. Use adjudicated patterns to develop neutral screening of public project approvals and procurement, not to presume guilt in other development deals.",
+      "links": [
+        "H1",
+        "H2",
+        "H3"
+      ]
+    },
+    {
+      "id": "chao-foremost",
+      "name": "Elaine Chao / Foremost Group",
+      "country": "China",
+      "status": "closed",
+      "statusText": "Inspector General review · prosecution declined",
+      "role": "Former U.S. Secretary of Transportation",
+      "sector": "Maritime family business / official travel",
+      "metric": "No amount",
+      "metricLabel": "Personal trade-derived proceeds not established",
+      "summary": "A DOT Inspector General inquiry considered potential misuse of public office involving Chao's family and its shipping business, including arrangements for a planned 2017 China trip that was canceled. The case is an ethics and access-control benchmark, not proof of personal enrichment.",
+      "facts": [
+        [
+          "2017 trip planning",
+          "DOT OIG records describe proposed official-trip events involving family interests, logistical support and agency ethics concerns. The trip was canceled.",
+          [
+            "C1"
+          ]
+        ],
+        [
+          "2020–2021 review closure",
+          "The OIG presented potential misuse findings to two DOJ offices in December 2020; both declined criminal action. The OIG closed the investigation and referred its report to DOT counsel.",
+          [
+            "C1"
+          ]
+        ]
+      ],
+      "analysis": "Separate commercial family association from the officeholder's own beneficial interest, and proposed travel from actual government expenditure or commercial benefit. The report does not establish a personal profit amount attributable to trade with China.",
+      "gap": "The record warrants careful review of official-capacity events and applicable administrative ethics controls. It does not justify labeling Chao criminally corrupt. The prosecution declinations and canceled trip are material context.",
+      "links": [
+        "C1"
+      ]
+    },
+    {
+      "id": "mcgonigal-deripaska",
+      "name": "Charles McGonigal / Oleg Deripaska",
+      "country": "Russia",
+      "status": "adjudicated",
+      "statusText": "Adjudicated sanctions conspiracy · post-service",
+      "role": "Former FBI counterintelligence official · comparator",
+      "sector": "Cross-border professional services (not commodity trade)",
+      "metric": "50 months",
+      "metricLabel": "Sentence in Russian sanctions-related case",
+      "summary": "A former senior FBI official pleaded guilty to a conspiracy to violate sanctions and launder money by providing services to sanctioned Russian oligarch Oleg Deripaska after leaving government. Included as a revolving-door comparator, not as an elected politician.",
+      "facts": [
+        [
+          "2018 sanctions / 2021 service",
+          "DOJ reports Deripaska was designated in 2018; McGonigal later investigated a rival for compensation in violation of sanctions.",
+          [
+            "M1"
+          ]
+        ],
+        [
+          "2023 disposition",
+          "Guilty plea and December 2023 sentence of 50 months establish the sanctions-related offense.",
+          [
+            "M1",
+            "M2"
+          ]
+        ],
+        [
+          "Separate matter",
+          "The $225,000 in undisclosed cash in McGonigal's separate case concerned an individual tied to Albania; it must not be characterized as Russian proceeds.",
+          [
+            "M3"
+          ]
+        ]
+      ],
+      "analysis": "This establishes a verified services-related sanctions case involving a former public servant, illustrating a post-employment monitoring window. Do not merge separate prosecutions or conflate services with physical trade flows.",
+      "gap": "Use the case for control design: compare designation dates, service dates, actual service recipients and post-employment relationships. No inference about other former officials is justified.",
+      "links": [
+        "M1",
+        "M2",
+        "M3"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "R1",
+      "title": "SEC · Navigator Holdings FY2016 Form 20-F (2017)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1581804/000119312517065882/d314750d20f.htm",
+      "note": "Customer concentration, consolidated income statement."
+    },
+    {
+      "id": "R2",
+      "title": "SEC · Navigator Holdings FY2017 Form 20-F (2018)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1581804/000119312518070502/d494448d20f.htm",
+      "note": "Our Customers table; operating revenue; principal shareholders."
+    },
+    {
+      "id": "R3",
+      "title": "SEC · Navigator Schedule 13G/A (2015)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1581804/000091420815000155/navigatorholdingsltd12312014.htm",
+      "note": "Item 4: fund shares and historical Ross voting/disposition relationship."
+    },
+    {
+      "id": "R4",
+      "title": "OGE · Ross ethics agreement, January 15, 2017",
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/C4D33DB26307189E852580C8002C7A72/%24FILE/Ross%2C%20Wilbur%20L%20finalAmendedEA.pdf",
+      "note": "Recusal and divestiture commitments."
+    },
+    {
+      "id": "R5",
+      "title": "OGE · July 13, 2018 correspondence and July 12 letter",
+      "url": "https://www.oge.gov/web/OGE.nsf/Congressional%20Correspondence/D5BC47A0503D2DD1852585B6005A1FCD/%24FILE/Letter%20to%20Congressman%20Krishnamoorthi%20in%20response%20to%20his%20letter%20dated%20June%2021%2C%202018.pdf",
+      "note": "OGE jurisdiction and compliance concerns; not an insider-trading finding."
+    },
+    {
+      "id": "R6",
+      "title": "ICIJ · Paradise Papers, November 5, 2017",
+      "url": "https://www.icij.org/investigations/paradise-papers/donald-trumps-commerce-secretary-wilbur-ross-and-his-russian-business-ties/",
+      "note": "Reported retained fund interests, charter relationship, and Commerce response."
+    },
+    {
+      "id": "T1",
+      "title": "SEC · Trump Tower Commercial Condominium offering materials (2012)",
+      "url": "https://www.sec.gov/Archives/edgar/data/850779/000153949712000490/fwp.htm",
+      "note": "Major Tenants: ICBC annual underwritten base rent and lease expiration."
+    },
+    {
+      "id": "T2",
+      "title": "House Oversight Democratic staff · White House for Sale (January 4, 2024)",
+      "url": "https://oversightdemocrats.house.gov/imo/media/doc/2024-01-04.COA%20DEMS%20-%20Mazars%20Report.pdf",
+      "note": "Page 14 and China section, p. 45 onward; staff methodology and billing records."
+    },
+    {
+      "id": "T3",
+      "title": "House Oversight Democratic staff · Release with payment breakdown (January 4, 2024)",
+      "url": "https://oversightdemocrats.house.gov/news/press-releases/oversight-democrats-release-report-proving-trump-pocketed-millions-from-at-least",
+      "note": "Component amounts and dates."
+    },
+    {
+      "id": "T4",
+      "title": "U.S. Supreme Court · Trump v. CREW, No. 20-330 (January 25, 2021)",
+      "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/20-330.html",
+      "note": "Check disposition of first-term emoluments litigation; no merits ruling in the case."
+    },
+    {
+      "id": "T5",
+      "title": "Reuters · January 4, 2024 report and response",
+      "url": "https://www.investing.com/news/world-news/trump-business-got-at-least-78-million-in-foreign-payments-during-presidency-report-3267478",
+      "note": "Independent coverage of the partisan staff report."
+    },
+    {
+      "id": "L1",
+      "title": "OGE · Howard Lutnick ethics agreement, January 21, 2025",
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/436440318CFB67BE85258C1C003219C1/%24FILE/Lutnick%2C%20Howard%20%20finalEA.pdf",
+      "note": "Recusal terms; Appendix A lists subsidiaries including China/Hong Kong names."
+    },
+    {
+      "id": "L2",
+      "title": "OGE · Lutnick Form 278-T, signed November 5, 2025",
+      "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/8C12E5475578E84385258D5C00345940/%24FILE/Howard-Lutnick-11.05.2025-278T.pdf",
+      "note": "October 6 sales, May 16 agreements and regulatory approvals in endnotes."
+    },
+    {
+      "id": "L3",
+      "title": "SEC · BGC Group FY2025 Form 10-K (2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1094831/000162828026013162/bgcg-20251231.htm",
+      "note": "Global brokerage operations; Beijing, Shanghai, Hong Kong office locations."
+    },
+    {
+      "id": "L4",
+      "title": "SEC · BGC Group FY2025 Form 10-K/A (2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1094831/000121390026048621/ea0286650-10ka1_bgcgroup.htm",
+      "note": "Related transactions section, 2025 Howard W. Lutnick Divestiture Events, pp. 69–71."
+    },
+    {
+      "id": "S1",
+      "title": "DOJ · U.S. v. Sun and Hu, original indictment (2024)",
+      "url": "https://www.justice.gov/d9/2024-09/sun_and_hu_indictment.pdf",
+      "note": "Docket 24-CR-346; paragraphs 74–76 allege assistance to seafood exports."
+    },
+    {
+      "id": "S2",
+      "title": "DOJ · Superseding charges, June 26, 2025",
+      "url": "https://www.justice.gov/usao-edny/pr/former-high-ranking-new-york-state-government-employee-and-her-husband-charged",
+      "note": "PPE procurement allegations; links to superseding indictment."
+    },
+    {
+      "id": "S3",
+      "title": "AP · Mistrial after deadlocked jury, December 22, 2025",
+      "url": "https://apnews.com/article/3d1eb0149d5d8a5003d4ea7a57441f9b",
+      "note": "All counts unresolved after first trial; defense response."
+    },
+    {
+      "id": "S4",
+      "title": "Defense counsel · December 22, 2025 statement",
+      "url": "https://aellaw.com/ael-wins-mistrial-in-federal-fara-fraud-and-money-laundering-trial-jury-deadlocked-on-all-counts/",
+      "note": "Sun maintains innocence and disputes the government's case."
+    },
+    {
+      "id": "S5",
+      "title": "World Journal · December 16, 2026 court status report (Chinese)",
+      "url": "https://www.worldjournal.com/wj/story/121470/9945012?zh-cn=",
+      "note": "Reports possible 2027 retrial dates; not a court order or confirmed trial date."
+    },
+    {
+      "id": "S6",
+      "title": "U.S. District Court, EDNY · July 10, 2025 memorandum and order",
+      "url": "https://www.govinfo.gov/content/pkg/USCOURTS-nyed-1_24-cr-00346/pdf/USCOURTS-nyed-1_24-cr-00346-3.pdf",
+      "note": "Court's summary of allegations; interlocutory order, not adjudication of guilt."
+    },
+    {
+      "id": "H1",
+      "title": "DOJ · Shen Zhen New World I LLC verdict, November 10, 2022",
+      "url": "https://www.justice.gov/usao-cdca/pr/chinese-real-estate-developer-s-la-based-company-found-guilty-paying-over-1-million",
+      "note": "Company conviction in Chinese-linked development bribery scheme."
+    },
+    {
+      "id": "H2",
+      "title": "DOJ · Huizar sentencing, January 26, 2024",
+      "url": "https://www.justice.gov/usao-cdca/pr/former-los-angeles-politician-jose-huizar-sentenced-13-years-federal-prison",
+      "note": "Plea, sentencing and distinct bribery schemes."
+    },
+    {
+      "id": "H3",
+      "title": "DOJ · Company sentencing, May 12, 2023",
+      "url": "https://www.justice.gov/usao-cdca/pr/chinese-real-estate-developers-la-company-fined-4-million-providing-over-1-million",
+      "note": "Corporate punishment; $4 million fine is not additional benefit to Huizar."
+    },
+    {
+      "id": "C1",
+      "title": "DOT Inspector General · March 2, 2021 letter and report, CC2021005",
+      "url": "https://www.oig.dot.gov/sites/default/files/DOT%20OIG%20Letter%20to%20Chairman%20Peter%20DeFazio_2021-03-02.pdf",
+      "note": "Pages 4–6; canceled China trip; report closure and prosecutorial declinations."
+    },
+    {
+      "id": "M1",
+      "title": "DOJ · McGonigal guilty plea, August 15, 2023",
+      "url": "https://www.justice.gov/usao-sdny/pr/former-special-agent-charge-new-york-fbi-counterintelligence-division-pleads-guilty",
+      "note": "Admitted Russian sanctions and money-laundering conspiracy; service relationship."
+    },
+    {
+      "id": "M2",
+      "title": "DOJ · McGonigal sentencing, December 14, 2023",
+      "url": "https://www.justice.gov/usao-sdny/pr/former-special-agent-charge-new-york-fbi-counterintelligence-division-sentenced-50",
+      "note": "50-month sentence for 2021 conduct after leaving FBI."
+    },
+    {
+      "id": "M3",
+      "title": "DOJ · Separate concealment sentence, February 16, 2024",
+      "url": "https://www.justice.gov/usao-dc/pr/retired-fbi-special-agent-charge-sentenced-concealing-information-federal-bureau",
+      "note": "Distinct $225,000 Albania-linked matter; not Russian trade proceeds."
+    }
+  ],
+  "portals": [
+    {
+      "name": "Executive disclosures",
+      "url": "https://www.oge.gov/web/oge.nsf/section_landing_ethics-docs",
+      "description": "OGE 278e, 278-T, ethics agreements, compliance and divestiture records. Observe access and statutory use restrictions."
+    },
+    {
+      "name": "House disclosures",
+      "url": "https://disclosures-clerk.house.gov/FinancialDisclosure",
+      "description": "Annual filings and periodic transaction reports."
+    },
+    {
+      "name": "Senate disclosures",
+      "url": "https://www.senate.gov/legislative/Public_Disclosure/financial-disclosure.htm",
+      "description": "Annual filings and periodic disclosures, subject to access terms."
+    },
+    {
+      "name": "SEC EDGAR",
+      "url": "https://www.sec.gov/edgar/search/",
+      "description": "Issuer reports, 13D/G ownership filings, proxy statements, related-party transactions."
+    },
+    {
+      "name": "Foreign-agent filings",
+      "url": "https://www.justice.gov/nsd-fara/browsesearch-filings",
+      "description": "DOJ FARA registrants, foreign principals, agreements, receipts and disbursements."
+    },
+    {
+      "name": "OFAC sanctions",
+      "url": "https://sanctionssearch.ofac.treas.gov/?name=home.aspx",
+      "description": "Designations; verify status and ownership rules on the date at issue."
+    },
+    {
+      "name": "Federal contract awards",
+      "url": "https://www.usaspending.gov/search",
+      "description": "Federal awards and subawards; state procurement requires state portals."
+    },
+    {
+      "name": "Trade statistics",
+      "url": "https://dataweb.usitc.gov/",
+      "description": "Official aggregated merchandise trade; not shipment-level proof of a person's earnings."
+    }
+  ]
+}

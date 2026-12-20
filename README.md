@@ -14,3 +14,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+
+## Public integrity research desk
+
+The published Corruption page (`corruption.html`) is an open-source, nonpartisan research snapshot. `corruption-research.json` contains the case records, evidence links, analysis and limits. `corruption.js` handles local filtering; there is no live data ingestion or automatic determination of wrongdoing. The older demo remains synthetic. Review findings and linked evidence before updating or publishing new material.
